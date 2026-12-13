@@ -1,7 +1,0 @@
-{
-  "functions": {
-    "api/copilot.js": {
-      "maxDuration": 30
-    }
-  }
-}
